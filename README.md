@@ -1,32 +1,35 @@
-# Rshash
+# Hi, I'm Rshash 👋
 
-> Website development and the creation of accounting and business management systems
+> Web developer building modern websites and business/accounting management systems.
 
-📍 Riyadh, Saudi Arabia (originally from Yemen)
+📍 **Riyadh, Saudi Arabia** · 🌍 Originally from Yemen
 
-📧 [srwr50931@gmail.com](mailto:srwr50931@gmail.com)
+---
 
-## About
+## About Me
 
-- I build websites and accounting/business management systems.
-- Based in Riyadh, Saudi Arabia; originally from Yemen.
-- I work with HTML and JavaScript.
-- Open to collaboration and new projects.
+I design and build clean, fast, and responsive web applications, with a strong focus on business and accounting management systems. I work mainly with HTML, CSS, and JavaScript, and I enjoy turning real business needs into simple, usable tools.
+
+- 💼 **Focus:** websites, accounting systems, business management tools
+- 🛠️ **Stack:** HTML5, CSS3, JavaScript
+- 🤝 **Open to:** collaboration and new projects
+- 📫 **Contact:** [srwr50931@gmail.com](mailto:srwr50931@gmail.com)
 
 ## Tech Stack
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-## Projects
+## Featured Projects
 
-| Project | Language |
-|---|---|
-| [7med](https://github.com/sabarokep-boop/7med) | JavaScript |
-| [Videotik](https://github.com/sabarokep-boop/Videotik) | HTML |
-| [Almkla.cr7](https://github.com/sabarokep-boop/Almkla.cr7) | HTML |
-| [Convertbdf](https://github.com/sabarokep-boop/Convertbdf) | HTML |
+| Project | Description | Tech |
+|---|---|---|
+| [Rshash](https://github.com/sabarokep-boop/Rshash) | TikTok & Instagram video downloader with a FastAPI backend | HTML, Python |
+| [Videotik](https://github.com/sabarokep-boop/Videotik) | Web app (PWA) with icons, manifest, and offline support | HTML |
+| [7med](https://github.com/sabarokep-boop/7med) | Interactive web application | JavaScript |
+| [Almkla.cr7](https://github.com/sabarokep-boop/Almkla.cr7) | Educational website with school books and supporting tools | HTML |
+| [Convertbdf](https://github.com/sabarokep-boop/Convertbdf) | Online tools to convert between PDF, images, Excel, and text | HTML |
 
 ## GitHub Stats
 
@@ -35,4 +38,9 @@
 
 ## Contact
 
-- Email: srwr50931@gmail.com
+- 📧 Email: [srwr50931@gmail.com](mailto:srwr50931@gmail.com)
+- 📍 Location: Riyadh, Saudi Arabia
+
+---
+
+_Thanks for visiting my profile!_
