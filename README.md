@@ -2,7 +2,7 @@
 
 > Web developer building modern websites and business/accounting management systems.
 
-📍 **Riyadh, Saudi Arabia** · 🌍 Originally from Yemen
+📍 في السعوديه الرياض ولاكن اصلي يمني
 
 ---
 
@@ -39,7 +39,7 @@ I design and build clean, fast, and responsive web applications, with a strong f
 ## Contact
 
 - 📧 Email: [srwr50931@gmail.com](mailto:srwr50931@gmail.com)
-- 📍 Location: Riyadh, Saudi Arabia
+- 📍 Location: في السعوديه الرياض ولاكن اصلي يمني
 
 ---
 
